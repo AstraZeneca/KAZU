@@ -110,7 +110,7 @@ class KazuToLabelStudioConverter:
                     """Currently we can't handle entities with 3 spans.
                     Problems would occur when we convert back to Kazu Ents for the comparison
                     (see LSToKazuConversion._create_non_contiguous_entities).
-                    This is because we don't anticipate 3-span entities actually occuring, and
+                    This is because we don't anticipate 3-span entities actually occurring, and
                     it would complicate the code to handle these.
                     Adding this warning as a safeguard"""
                 )
@@ -574,7 +574,7 @@ class LabelStudioManager:
         :param docs: either a list of kazu documents, or a list of a set of kazu
             documents. If using the latter, each document in the set should be
             identical, apart from the entity information. Each documents entity
-            information will form a seperate annotation set in label studio.
+            information will form a separate annotation set in label studio.
         :return:
         """
         if isinstance(docs[0], list):
@@ -610,7 +610,7 @@ class LabelStudioManager:
         :param docs: either a list of kazu documents, or a list of a set of kazu
             documents. If using the latter, each document in the set should be
             identical, apart from the entity information. Each documents entity
-            information will form a seperate annotation set in label studio.
+            information will form a separate annotation set in label studio.
         :return:
         """
         if isinstance(docs[0], list):

@@ -91,7 +91,7 @@ class TfIdfScorer(metaclass=Singleton):
 
 class GildaTfIdfScorer(metaclass=Singleton):
     """This class uses a single TFIDF model for 'Gilda-inspired' method of
-    disambiguation. It uses a pretrained TF-IDF model, and contexual text mapped to
+    disambiguation. It uses a pretrained TF-IDF model, and contextual text mapped to
     knowledgebase identifiers (such as wikipedia descriptions of the entity). The sparse
     matrices of these contexts are then compared cosine wise with a target matrix to
     determine the most likely identifier.
@@ -174,7 +174,7 @@ class GildaTfIdfScorer(metaclass=Singleton):
         single one in memory at runtime, we keep them on disk
         until needed.
 
-        Note that the directory and filename are specified seperately,
+        Note that the directory and filename are specified separately,
         so that disk caching works correctly on different machines.
 
         :param directory: Directory containing contexts file

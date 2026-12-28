@@ -234,7 +234,7 @@ class Pipeline:
         if step_namespaces is not None:
             if step_group is not None:
                 raise PipelineValueError(
-                    "Passing both step_namespaces and step_group to Pipeline.__call__ is incomptable."
+                    "Passing both step_namespaces and step_group to Pipeline.__call__ is incompatible."
                     " Only one may be passed in a single call."
                 )
 

@@ -260,7 +260,7 @@ nitpick_ignore = [
     # pydantic uses mkdocs, not Sphinx, and doesn't seem to have full API docs
     ("py:class", "pydantic.main.BaseModel"),
     # ray does have sphinx docs (at https://docs.ray.io/en/latest/ , but we don't need them for anything else)
-    # but it doesn't have a reference in its docs for a bunch of stuff (suprisingly)
+    # but it doesn't have a reference in its docs for a bunch of stuff (surprisingly)
     ("py:class", "ray._raylet.ObjectRef"),
     ("py:class", "ray.util.queue.Queue"),
     # regex doesn't seem to have API docs at all

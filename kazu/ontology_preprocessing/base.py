@@ -78,7 +78,7 @@ class OntologyParser(ABC):
     forms the ``is_symbolic`` parameter to :meth:`~.score_and_group_ids`.
 
     If the underlying knowledgebase contains more than one entity type,
-    muliple parsers should be implemented, subsetting accordingly (e.g.
+    multiple parsers should be implemented, subsetting accordingly (e.g.
     MEDDRA_DISEASE, MEDDRA_DIAGNOSTIC).
     """
 

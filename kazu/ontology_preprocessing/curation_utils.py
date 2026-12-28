@@ -215,7 +215,7 @@ class OntologyResourceSetCompleteReport:
     for a given :class:`kazu.ontology_preprocessing.base.OntologyParser`, such as any
     conflicts in how string matching is configured, or discrepancies between resources
     produced by :class:`kazu.ontology_preprocessing.autocuration.AutoCurator` and their
-    human curated overrrides."""
+    human curated overrides."""
 
     #: parser linking candidates before they are processed with :class:`.OntologyStringResource`\\s
     intermediate_linking_candidates: set[LinkingCandidate]

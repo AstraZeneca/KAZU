@@ -38,7 +38,7 @@ SPACY_DEFAULT_INFIXES = (
     ]
 )
 
-# We remove the hypen infix pattern because splitting by hyphens causes problems like
+# We remove the hyphen infix pattern because splitting by hyphens causes problems like
 # splitting the company name 'ALK-Abello' into ['ALK', '-', 'Abello']
 # and then potentially recognising ALK as a gene.
 

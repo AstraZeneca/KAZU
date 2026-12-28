@@ -144,7 +144,7 @@ def initial_lowercase_then_upper_to_case_sensitive(
 def multiword(
     resource: OntologyStringResource,
 ) -> OntologyStringResource:
-    """If any synonym has more than one words, it's likely a noun phase and we should
+    """If any synonym has more than one word, it's likely a noun phrase and we should
     mark all synonyms PROBABLE.
 
     :param resource:

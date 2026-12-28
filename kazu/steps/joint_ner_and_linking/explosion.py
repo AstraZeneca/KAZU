@@ -123,5 +123,5 @@ class ExplosionStringMatchingStep(ParserDependentStep):
                 )
 
             # if one section of a doc fails after others have succeeded, this will leave failed docs
-            # in a partially processed state. It's actually unclear to me whether this is desireable or not.
+            # in a partially processed state. It's actually unclear to me whether this is desirable or not.
             section.entities.extend(entities)

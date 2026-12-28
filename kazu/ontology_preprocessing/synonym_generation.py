@@ -401,7 +401,7 @@ class VerbPhraseVariantGenerator(SynonymGenerator):
     ):
         """
 
-        :param tense_templates: template expressons to generate, for example:
+        :param tense_templates: template expressions to generate, for example:
 
             .. code-block:: python
 

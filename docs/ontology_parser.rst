@@ -260,7 +260,7 @@ The flow of an ontology parser to handling the underlying strings is as follows:
    :class:`.OntologyStringConflictAnalyser`.
 4) The final set of the automatically generated :class:`.OntologyStringResource`\s is serialised in the model pack. This
    is required when upgrading to a new version of the ontology, and can also be used as the basis for human curations
-   (supplied via a seperate file to the ``curations_path`` argument to :class:`.OntologyParser`).
+   (supplied via a separate file to the ``curations_path`` argument to :class:`.OntologyParser`).
 5) The automatically generated set of :class:`.OntologyStringResource` is guaranteed to be consistent. However, it can be difficult
    to determine whether any additional human curations will cause a conflict. Therefore, the
    :class:`.OntologyStringConflictAnalyser` will run each time the :meth:`.OntologyParser.populate_databases` method is

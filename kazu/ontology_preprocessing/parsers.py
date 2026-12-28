@@ -681,9 +681,9 @@ class GeneOntologyParser(RDFGraphParser):
     Differences from its parent class :class:`~.RDFGraphParser`:
 
     1. Specify an appropriate ``uri_regex`` and ``synonym_predicates`` for the Gene Ontology.
-    2. Drop entities with a defalt label containing ``obsolete`` - see :meth:`~.parse_to_dataframe`.
+    2. Drop entities with a default label containing ``obsolete`` - see :meth:`~.parse_to_dataframe`.
     3. Cache the parsing of the rdf file, since we have multiple parsers that use different parts of the ontology,
-       so this saves re-parsing the source file multiple times, which is a signficant cost as the file is very large
+       so this saves re-parsing the source file multiple times, which is a significant cost as the file is very large
        and parsing rdf is expensive.
 
     Subclasses of this class like :class:`~.BiologicalProcessGeneOntologyParser` filter
@@ -764,7 +764,7 @@ class GeneOntologyParser(RDFGraphParser):
     def parse_to_dataframe(self) -> pd.DataFrame:
         """A modification of :meth:`RDFGraphParser.parse_to_dataframe`.
 
-        The only difference from the overriden method is that this drops entities where
+        The only difference from the overridden method is that this drops entities where
         the default label contains ``obsolete``, as these are no longer relevant for Gene
         Ontology NER/Entity Linking.
         """
@@ -1096,7 +1096,7 @@ class HGNCGeneOntologyParser(OntologyParser):
 
 
 class ChemblOntologyParser(OntologyParser):
-    """Input is a directory containing an extracted sqllite dump from Chembl.
+    """Input is a directory containing an extracted SQLite dump from Chembl.
 
     .. deprecated:: 2.1.0
        Use :class:`kazu.ontology_preprocessing.parsers.ChemblParquetOntologyParser` instead.
@@ -1130,7 +1130,7 @@ class ChemblOntologyParser(OntologyParser):
 
 
 class ChemblParquetOntologyParser(OntologyParser):
-    """Input is a parquet file containing an extracted sqllite dump from Chembl.
+    """Input is a parquet file containing an extracted SQLite dump from Chembl.
 
     .. note::
        See :class:`kazu.ontology_preprocessing.downloads.ChemblParquetOntologyDownloader` for how the extraction is performed.
@@ -1197,7 +1197,7 @@ class CellosaurusOntologyParser(OntologyParser):
         ids_and_source: IdsAndSource,
         is_symbolic: bool,
     ) -> tuple[AssociatedIdSets, EquivalentIdAggregationStrategy]:
-        """Treat all synonyms as seperate cell lines.
+        """Treat all synonyms as separate cell lines.
 
         :param ids_and_source:
         :param is_symbolic:

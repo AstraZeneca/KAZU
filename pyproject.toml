@@ -15,7 +15,7 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Medical Science Apps.",
 ]
 dependencies = [
-  # pinning spacy because larger versions cause dependcy issues with thinc and various packages on 7/10/2024
+  # pinning spacy because larger versions cause dependency issues with thinc and various packages on 7/10/2024
   # Also needs to be at least 3.4.2 on python 3.11 (see https://github.com/explosion/spaCy/issues/12697)
   "spacy==3.7.0",
   # note to kazu devs: if the torch version changes in future,

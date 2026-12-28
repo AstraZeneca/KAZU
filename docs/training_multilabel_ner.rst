@@ -14,7 +14,7 @@ Creating training data
 -----------------------
 
 First, we need an LLM to annotate a bunch of documents for us, and potentially clean up their sometimes unpredictable output.
-To do this, follow the instuctions as described in :ref:`scaling_kazu`\.Then split the data into ```train/test/eval``` folders.
+To do this, follow the instructions as described in :ref:`scaling_kazu`\.Then split the data into ```train/test/eval``` folders.
 
 Running the training
 ---------------------

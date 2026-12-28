@@ -35,7 +35,7 @@ from kazu.steps.joint_ner_and_linking.memory_efficient_string_matching import (
 @pytest.fixture(scope="session")
 def override_kazu_test_config():
     def _override_kazu_test_config(overrides: list[str]) -> DictConfig:
-        """Return an optionally overriden copy of the kazu test config.
+        """Return an optionally overridden copy of the kazu test config.
 
         :return:
         """
