@@ -6,7 +6,7 @@ doesn't find the class documented where it expects it to be.
 
 Effort will be saved if this is configured after intersphinx (although the behaviour will not change).
 
-In essense, we allow configuring a mapping of 'where Sphinx (and intersphinx) expect to find an object' to 'where it will actually
+In essence, we allow configuring a mapping of 'where Sphinx (and intersphinx) expect to find an object' to 'where it will actually
 find it'.
 
 The problem in more detail: when Sphinx tries to create references for type hints, it ultimately (usually) uses the __qualname__

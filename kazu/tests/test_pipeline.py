@@ -83,7 +83,7 @@ unprocessed_docs_strat = st.lists(
 )
 def test_full_pipeline_and_serialisation(kazu_default_pipeline: Pipeline, docs: list[Document]):
     """Test some hypothesis-generated documents run through the default pipeline without
-    an exception occuring during processing.
+    an exception occurring during processing.
 
     This tests both that the configs are correct, and that documents should not fail
     processing in general.
